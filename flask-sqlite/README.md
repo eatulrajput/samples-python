@@ -126,19 +126,11 @@ rm -rf instance
 sudo -E env PATH="$PATH" keploy test -c "python app.py" --delay 10
 ```
 
-### 4. Test Summary & HTML Report
+### 4. Test Summary & Report
 
 ![Keploy Test Run Summary](assets/summary.png)
 
-After running `keploy test`, view the generated HTML report at [keploy/reports/test-run-0/report.html](keploy/reports/test-run-0/report.html):
-
-```bash
-# Open directly in your browser
-xdg-open keploy/reports/test-run-0/report.html
-
-# Or serve locally and visit http://localhost:8080/test-run-0/report.html
-python3 -m http.server 8080 --directory keploy/reports
-```
+After running `keploy test`, the summary is printed in the terminal and YAML reports are written locally under `keploy/reports/` (for example, `keploy/reports/test-run-0/test-set-0-report.yaml`, which is gitignored).
 
 ---
 
